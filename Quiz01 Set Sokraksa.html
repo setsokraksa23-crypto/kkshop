@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Phone Shop</title>
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    body {
+      background: #f8f9fa;
+    }
+    .product-card img {
+      height: 250px;
+      object-fit: contain;
+    }
+    .staff-card img {
+      height: 300px;
+      object-fit: cover;
+    }
+    .sidebar {
+      background: white;
+      padding: 20px;
+      border-radius: 8px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+    .staff-section {
+      background: #e9ecef;
+      padding: 30px;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+  <div class="container">
+    <div class="collapse navbar-collapse">
+      <ul class="navbar-nav ms-right">
+        <li class="nav-item"><a class="nav-link text-light" href="#">Mobile Phone</a></li>
+        <li class="nav-item"><a class="nav-link text-light" href="#">Tablet</a></li>
+        <li class="nav-item"><a class="nav-link text-light" href="#">Smart Watch</a></li>
+        <li class="nav-item"><a class="nav-link text-light" href="#">Laptop</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- Content -->
+<div class="container my-4">
+  <div class="row">
+    <!-- Sidebar -->    
+    <div class="col-md-3">
+      <div class="sidebar">
+        <ul class="list-group">
+          <li class="list-group-item d-flex justify-content-between align-items-center">
+            iPhone <span class="badge bg-primary rounded-pill">12</span>
+          </li>
+          <li class="list-group-item d-flex justify-content-between align-items-center">
+            Samsung <span class="badge bg-primary rounded-pill">20</span>
+          </li>
+          <li class="list-group-item d-flex justify-content-between align-items-center">
+            Huawei <span class="badge bg-primary rounded-pill">9</span>
+          </li>
+          <li class="list-group-item d-flex justify-content-between align-items-center">
+            Xiaomi <span class="badge bg-primary rounded-pill">15</span>
+          </li>
+          <li class="list-group-item d-flex justify-content-between align-items-center">
+            LG <span class="badge bg-primary rounded-pill">7</span>
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Products -->
+    <div class="col-md-9">
+      <div class="row g-3">
+        <!-- Product Card -->
+        <div class="col-md-4">
+          <div class="card product-card">
+            <img src="images/product/white-1-1740197381HEwBe.png" class="card-img-top" alt="iPhone 16e">
+            <div class="card-body">
+              <h5 class="card-title">iPhone 16e</h5>
+              <p class="text-danger">$699</p>
+              <a href="#" class="btn btn-sm btn-outline-primary">More..</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="card product-card">
+            <img src="images/product/desert-titanium-1726818848FBBCx.png" class="card-img-top" alt="iPhone 16 Pro Max">
+            <div class="card-body">
+              <h5 class="card-title">iPhone 16 Pro Max</h5>
+              <p class="text-danger">$1,209</p>
+              <a href="#" class="btn btn-sm btn-outline-primary">More..</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="card product-card">
+            <img src="images/product/natural-titanium-17268188483g9nW.png" class="card-img-top" alt="iPhone 16 Pro">
+            <div class="card-body">
+              <h5 class="card-title">iPhone 16 Pro</h5>
+              <p class="text-danger">$1,069</p>
+              <a href="#" class="btn btn-sm btn-outline-primary">More..</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card product-card">
+            <img src="images/product/teal-1726814145waTa2.png" class="card-img-top" alt="iPhone 16 Plus">
+            <div class="card-body">
+              <h5 class="card-title">iPhone 16 Plus</h5>
+              <p class="text-danger">$959</p>
+              <a href="#" class="btn btn-sm btn-outline-primary">More..</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="card product-card">
+            <img src="images/product/ultramarine-17268141467e4Uf.png" class="card-img-top" alt="iPhone 16">
+            <div class="card-body">
+              <h5 class="card-title">iPhone 16</h5>
+              <p class="text-danger">$839</p>
+              <a href="#" class="btn btn-sm btn-outline-primary">More..</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="card product-card">
+            <img src="images/product/iphone-15-pro-max-titanium-1696500627l3hKH.png" class="card-img-top" alt="iPhone 15 Pro Max">
+            <div class="card-body">
+              <h5 class="card-title">iPhone 15 Pro Max</h5>
+              <p class="text-danger">$1,139</p>
+              <a href="#" class="btn btn-sm btn-outline-primary">More..</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Staff Section -->
+<div class="staff-section">
+  <div class="container">
+    <h4 class="mb-4">OUR STAFF</h4>
+    <div class="row g-3">
+      <div class="col-md-3">
+        <div class="card staff-card">  
+          <div class="card-body text-center">
+            <h5 class="card-title">Emma Richardson</h5>
+            <p class="text-primary">Seller</p>
+             <img src="images/staff/img-9.png" class="card-img-top" alt="Emma Richardson">
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-3">
+        <div class="card staff-card">  
+          <div class="card-body text-center">
+            <h5 class="card-title">Liam Carter</h5>
+            <p class="text-success">Tech Blogger</p>
+               <img src="images/staff/img-10.png" class="card-img-top" alt="Liam Carter">
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-3">
+        <div class="card staff-card">
+          <div class="card-body text-center">
+            <h5 class="card-title">Noah Martinez</h5>
+            <p class="text-primary">Seller</p>
+              <img src="images/staff/img-11.png" class="card-img-top" alt="Noah Martinez">
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
